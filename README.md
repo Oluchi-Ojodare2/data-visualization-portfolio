@@ -20,6 +20,8 @@ MS in Business Analytics student at the University of Arizona. I turn data into 
 
 **Brand Standards Application in Tableau (Nov 21, 2026):** I applied IMDb brand standards to a movie audience engagement dashboard, then made a recommendation for Dana Ruiz, VP of Advertising Sales: which content-rating segments should be prioritized for next year's advertising packages? [View the interactive dashboard](https://public.tableau.com/views/BrandStandardsApplication-IMDb/DataMoviesIMDBDashboard). One thing I'd change: I would evaluate the distribution and coverage of the data before choosing my business question. This would help me identify the most meaningful comparisons earlier and avoid rebuilding visualizations when a category has too few observations.
 
+**American Express Credit Risk Analysis (Nov 2026):** A team entry in the American Express Credit Risk Business Analytics Competition. The dashboard asks which customer behaviors predict credit risk better than application data, and it includes a policy simulator. [View the interactive dashboard](https://public.tableau.com/views/AmexDashboardDraft/Whatpredictsrisk)
+
 AI use: ChatGPT supported Tableau troubleshooting, refinement of dashboard text and design justification.
 
 ## Training and Credentials
