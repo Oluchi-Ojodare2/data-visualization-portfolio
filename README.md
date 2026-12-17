@@ -30,7 +30,7 @@ Certificates are in the [power-bi](power-bi/), [adobe](adobe/) and [ai](ai/) fol
 
 ### Power BI (DataCamp)
 
-**Introduction to Power BI**, completed on 09/25/2026: [a link to my published Tableau story](https://public.tableau.com/views/PowerBICertifications_17905809882230/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).
+**Introduction to Power BI**, completed on 09/25/2026: [a link to my published Tableau story](https://public.tableau.com/views/PowerBICertifications_17905809882230/PowerBIStory_1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).
 
 **Introduction to DAX in Power BI**, completed on 10/01/2026: [a link to my published Tableau story](https://public.tableau.com/views/PowerBICertifications_17905809882230/PowerBIStory_1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).
 
