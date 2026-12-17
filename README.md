@@ -2,7 +2,7 @@
 
 ## About Me
 
-MS in Business Analytics student at the University of Arizona. I tell compelling stories and drive transformation through data, working across Excel, Tableau, Power BI and AI-assisted tools.
+MS in Business Analytics student at the University of Arizona. I tell compelling stories and drive transformation through data, working across Excel, Tableau and Power BI.
 
 [LinkedIn](https://www.linkedin.com/in/oluchiojodare/) · [Tableau Public](https://public.tableau.com/app/profile/oluchi.ojodare/vizzes)
 
