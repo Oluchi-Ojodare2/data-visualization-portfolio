@@ -1,6 +1,4 @@
-# Oluchi Ojodare
-
-Data Visualization Portfolio
+<h1>Oluchi Ojodare<br><sub>Data Visualization Portfolio</sub></h1>
 
 ## About Me
 
