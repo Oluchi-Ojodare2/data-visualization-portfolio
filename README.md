@@ -8,19 +8,39 @@ MS in Business Analytics student at the University of Arizona. I turn data into 
 
 ## Featured Work
 
-**Account Profitability and Service Tiers:** Where is Southwest Office Solutions losing the most money on its 793 accounts, and which one policy change should the VP of Sales fund for FY2026? Recommendation: cap discounts at 20%. [View the interactive dashboard](https://public.tableau.com/views/Flex_3_Oluchi/AccountPortfolioDashboard?language=en-US&publish=yes&:sid=&:display_count=n&:origin=viz_share_link). If repeated, I would start earlier so there's more time to test each of the three levers before settling on one.
+### Account Profitability and Service Tiers
 
-**Card Growth Analysis, Wildcat Rewards Offer:** Which customer segment should Bear Down Bank target for its first Wildcat Rewards credit card pilot mailing? Finding: Colorado has the highest eligibility rate of any state, with 13 of 23 customers eligible (56.5%) at the fixed FICO cutoff of 670. [View the interactive dashboard](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17930776427590/ExplanatoryDashboard?language=en-US&publish=yes&:sid=&:display_count=n&:origin=viz_share_link). Next time, I would explore additional customer characteristics to better understand which eligible customers are most likely to adopt the card.
+Where is Southwest Office Solutions losing the most money on its 793 accounts, and which one policy change should the VP of Sales fund for FY2026? Recommendation: cap discounts at 20%. [View the interactive dashboard](https://public.tableau.com/views/Flex_3_Oluchi/AccountPortfolioDashboard?language=en-US&publish=yes&:sid=&:display_count=n&:origin=viz_share_link). If repeated, I would start earlier so there's more time to test each of the three levers before settling on one.
 
-**Bear Down Bank: Card Portfolio Analysis:** Which non-contactless cards should Bear Down Bank prioritize for early replacement to improve contactless readiness while avoiding unnecessary replacement costs? Recommendation: replace the 440 cards that still have more than 6 months of validity. [View the interactive dashboard](https://public.tableau.com/views/Card_Portfolio/ExploratoryDashboard?language=en-US&publish=yes&:sid=&:display_count=n&:origin=viz_share_link). If I did it again, I would experiment with alternative visual designs to communicate the portfolio's key findings even more clearly.
+---
+
+### Card Growth Analysis, Wildcat Rewards Offer
+
+Which customer segment should Bear Down Bank target for its first Wildcat Rewards credit card pilot mailing? Finding: Colorado has the highest eligibility rate of any state, with 13 of 23 customers eligible (56.5%) at the fixed FICO cutoff of 670. [View the interactive dashboard](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17930776427590/ExplanatoryDashboard?language=en-US&publish=yes&:sid=&:display_count=n&:origin=viz_share_link). Next time, I would explore additional customer characteristics to better understand which eligible customers are most likely to adopt the card.
+
+---
+
+### Bear Down Bank: Card Portfolio Analysis
+
+Which non-contactless cards should Bear Down Bank prioritize for early replacement to improve contactless readiness while avoiding unnecessary replacement costs? Recommendation: replace the 440 cards that still have more than 6 months of validity. [View the interactive dashboard](https://public.tableau.com/views/Card_Portfolio/ExploratoryDashboard?language=en-US&publish=yes&:sid=&:display_count=n&:origin=viz_share_link). If I did it again, I would experiment with alternative visual designs to communicate the portfolio's key findings even more clearly.
 
 ## More Work
 
-**Initial E-Commerce Profitability Analysis:** Which product subcategory should Southwest Office Solutions prioritize for margin recovery? [View the interactive dashboard](https://public.tableau.com/views/Advancing_in_Excel_and_Tableau_Pt1_Ojodare_Oluchi_Grace/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). If repeated, I would explore profit margin patterns across regions and customer segments.
+### Initial E-Commerce Profitability Analysis
 
-**Brand Standards Application in Tableau (Nov 21, 2026):** I applied IMDb brand standards to a movie audience engagement dashboard, then made a recommendation for Dana Ruiz, VP of Advertising Sales: which content-rating segments should be prioritized for next year's advertising packages? [View the interactive dashboard](https://public.tableau.com/views/BrandStandardsApplication-IMDb/DataMoviesIMDBDashboard). One thing I'd change: I would evaluate the distribution and coverage of the data before choosing my business question. This would help me identify the most meaningful comparisons earlier and avoid rebuilding visualizations when a category has too few observations.
+Which product subcategory should Southwest Office Solutions prioritize for margin recovery? [View the interactive dashboard](https://public.tableau.com/views/Advancing_in_Excel_and_Tableau_Pt1_Ojodare_Oluchi_Grace/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). If repeated, I would explore profit margin patterns across regions and customer segments.
 
-**American Express Credit Risk Analysis (Nov 2026):** A team entry in the American Express Credit Risk Business Analytics Competition. The dashboard asks which customer behaviors predict credit risk better than application data, and it includes a policy simulator. [View the interactive dashboard](https://public.tableau.com/views/AmexDashboardDraft/Whatpredictsrisk)
+---
+
+### Brand Standards Application in Tableau (Nov 21, 2026)
+
+I applied IMDb brand standards to a movie audience engagement dashboard, then made a recommendation for Dana Ruiz, VP of Advertising Sales: which content-rating segments should be prioritized for next year's advertising packages? [View the interactive dashboard](https://public.tableau.com/views/BrandStandardsApplication-IMDb/DataMoviesIMDBDashboard). One thing I'd change: I would evaluate the distribution and coverage of the data before choosing my business question. This would help me identify the most meaningful comparisons earlier and avoid rebuilding visualizations when a category has too few observations.
+
+---
+
+### American Express Credit Risk Analysis (Nov 2026)
+
+A team entry in the American Express Credit Risk Business Analytics Competition. The dashboard asks which customer behaviors predict credit risk better than application data, and it includes a policy simulator. [View the interactive dashboard](https://public.tableau.com/views/AmexDashboardDraft/Whatpredictsrisk)
 
 AI use: ChatGPT supported Tableau troubleshooting, refinement of dashboard text and design justification.
 
@@ -32,9 +52,13 @@ Certificates are in the [power-bi](power-bi/), [adobe](adobe/) and [ai](ai/) fol
 
 **Introduction to Power BI**, completed on 09/25/2026: [a link to my published Tableau story](https://public.tableau.com/views/PowerBICertifications_17905809882230/PowerBIStory_1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).
 
+---
+
 **Introduction to DAX in Power BI**, completed on 10/01/2026: [a link to my published Tableau story](https://public.tableau.com/views/PowerBICertifications_17905809882230/PowerBIStory_1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).
 
 In Flex 3, I calculated Profit Margin % separately for each tier by dividing total profit by total revenue in my PivotTable. In Power BI, I would build this as a measure because the margin should change based on what the user is viewing. Instead of averaging the margin for individual orders, the measure recalculates total profit divided by total revenue for the selected tier, region, or discount band. This gives Marcus the correct margin for whatever filters he applies without needing me to create a new PivotTable each time.
+
+---
 
 **Introduction to Data Visualization in Power BI**, completed on 10/10/2026: [a link to my published Tableau story](https://public.tableau.com/views/PowerBICertifications_17905809882230/PowerBIStory_1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link).
 
@@ -55,6 +79,8 @@ Design choice: I used a horizontal bar chart to compare non-contactless cards by
 Training completed: 10/31/2026
 
 AI disclosure: OpenAI. (2026). *ChatGPT (GPT-6)* [Large language model]. https://chatgpt.com/. Used October 31, 2026. Prompts included: "Review this infographic and confirm if it meets the assignment instructions".
+
+---
 
 **Product Pitch with Generative AI in Adobe Express (Nov 16, 2026)**
 
